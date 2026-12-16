@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Home Care Vendor Directory | Leo Chen Real Estate Group</title>
+<meta name="description" content="Orange County home service vendors from the Leo Chen Real Estate Group network, with the Home Care Concierge.">
+<meta name="theme-color" content="#255c8e">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#255c8e;--teal-dark:#1b4670;--blue:#4d7491;--crimson:#ad3457;--crimson-dark:#912a48;--panel:#242a3d;--ink:#1d2330;--body:#3d4452;--muted:#6b7280;--line:#e6e9ef;--bg:#fff;--soft:#f5f8fc;--teal-soft:#e9f0f7;--radius:18px;--maxw:1180px;--shadow:0 10px 30px rgba(29,35,48,.08);--shadow-lg:0 24px 60px rgba(37,92,142,.18);--foot:#2f374f;--footlink:#8195bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:18px;scroll-behavior:smooth}
+body{font-family:'Source Sans 3',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:var(--body);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal)}
+h1,h2,h3{color:var(--ink);line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--crimson);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:inherit;font-weight:700;font-size:.95rem;padding:12px 22px;border-radius:999px;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn-primary{background:var(--crimson);color:#fff;box-shadow:0 8px 22px rgba(173,52,87,.28)}
+.btn-primary:hover{background:var(--crimson-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--teal);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--teal)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
+.nav .logo img{width:215px;height:auto}
+.nav .btn{padding:11px 22px;font-size:.92rem}
+.hero{background:linear-gradient(180deg,var(--teal-soft),#fff);padding:64px 0 40px}
+.hero h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:14px}
+.hero h1 span{color:var(--crimson)}
+.hero .lead{font-size:1.15rem;max-width:720px}
+.count{margin:36px 0 18px;font-weight:700;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;padding-bottom:72px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;display:flex;flex-direction:column;transition:box-shadow .2s ease,transform .2s ease}
+.vcard:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.mono{height:120px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);margin-bottom:20px}
+.mono span{width:84px;height:84px;border-radius:50%;background:var(--teal-soft);color:var(--teal);font-weight:800;font-size:1.7rem;display:flex;align-items:center;justify-content:center;letter-spacing:.02em}
+.vbody{flex:1}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--crimson);margin-bottom:6px}
+.vcard h3{font-size:1.3rem;color:var(--teal);margin-bottom:12px}
+.vlines{list-style:none;margin-bottom:20px}
+.vlines li{display:flex;gap:10px;align-items:flex-start;color:var(--body);font-size:.95rem;line-height:1.45;margin-bottom:8px}
+.vlines li.muted{color:var(--muted)}
+.vlines svg{width:16px;height:16px;flex:none;margin-top:3px;fill:var(--teal)}
+.vbtns{display:flex;gap:10px;flex-wrap:wrap}
+.vbtns .btn{flex:1;min-width:120px}
+.note{background:var(--soft);border-top:1px solid var(--line);padding:28px 0;font-size:.85rem;color:var(--muted)}
+.modal{position:fixed;inset:0;background:rgba(29,35,48,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal.open{display:flex}
+.panel{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-lg);max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:36px;position:relative}
+.panel h2{font-size:1.6rem;margin-bottom:6px;color:var(--ink)}
+.panel p{margin:12px 0}
+.panel .close{position:absolute;top:12px;right:14px;background:none;border:0;font-size:1.8rem;line-height:1;color:var(--muted);cursor:pointer;padding:6px 10px}
+.panel h4{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson);margin:22px 0 8px}
+.contact{list-style:none}
+.contact li{margin-bottom:6px}
+.steps{margin:12px 0 4px 20px}
+.steps li{margin-bottom:8px}
+.panel .btn{margin-top:18px}
+.site-ft{background:var(--foot);color:#c9cfdd;font-size:.8rem;line-height:1.6;padding:48px 0 32px}
+.ft-logos{display:flex;align-items:center;gap:40px;flex-wrap:wrap;margin-bottom:28px}
+.ft-logos .lc{width:200px}.ft-logos .rb{width:120px}
+.site-ft a{color:var(--footlink);text-decoration:none}.site-ft a:hover{color:#fff}
+.ft-legal{padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.ft-legal p{margin:0}.ft-legal .broker{color:#fff;font-weight:600}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.nav .logo img{width:170px}.panel{padding:28px 22px}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="https://leochenre.com/" target="_blank" rel="noopener noreferrer"><img src="/assets/lcre-logo-4c.png" alt="Leo Chen Real Estate Group" width="365" height="103"></a>
+    <a class="btn btn-primary" href="/hcp/">HOME CARE PROGRAM</a>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Orange County Home Care Program</span>
+    <h1>Home service vendors <span>from our network.</span></h1>
+    <p class="lead">Pros we have worked with or gotten quotes from on Orange County homes. Tap Get Info for contact details, or Concierge and we handle the hand-off.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <p class="count">Results: 20</p>
+    <div class="grid" id="grid">
+<article class="vcard" data-i="69"><div class="mono"><span>OC</span></div><div class="vbody"><span class="tag">Handyman</span><h3>Oscar Chilel Building Services</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Costa Mesa and Irvine</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(949) 200-0605</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="68"><div class="mono"><span>LM</span></div><div class="vbody"><span class="tag">House Cleaning</span><h3>Lupe Munoz House Cleaning</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Costa Mesa and Mission Viejo</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 497-5183</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="70"><div class="mono"><span>EA</span></div><div class="vbody"><span class="tag">Appliance Installation</span><h3>Eclipse Appliance Installation</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Irvine</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(949) 200-0579</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="80"><div class="mono"><span>UG</span></div><div class="vbody"><span class="tag">Garage Doors</span><h3>Urgent Garage Doors</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 342-0467</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="57"><div class="mono"><span>8T</span></div><div class="vbody"><span class="tag">Termite &amp; Pest</span><h3>877 Termite</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Orange County (Santa Ana)</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 326-5350</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="60"><div class="mono"><span>HI</span></div><div class="vbody"><span class="tag">Home Inspection</span><h3>HomeTeam Inspection Service</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Long Beach and Orange County</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(949) 350-5128</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="59"><div class="mono"><span>A1</span></div><div class="vbody"><span class="tag">Termite &amp; Pest</span><h3>A-1 Bonded Termite</h3><ul class="vlines"><li class="muted">Contact details on request</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="58"><div class="mono"><span>AT</span></div><div class="vbody"><span class="tag">Termite &amp; Pest</span><h3>Accurate Termite and Pest Control</h3><ul class="vlines"><li class="muted">Contact details on request</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="67"><div class="mono"><span>FR</span></div><div class="vbody"><span class="tag">Plumbing</span><h3>Flushman Repair</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(562) 881-1999</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="6"><div class="mono"><span>PP</span></div><div class="vbody"><span class="tag">Plumbing</span><h3>PB Plumbing</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Long Beach</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(424) 800-1833</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="77"><div class="mono"><span>RO</span></div><div class="vbody"><span class="tag">Roofing</span><h3>Roofer On The Side</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 552-0809</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="53"><div class="mono"><span>II</span></div><div class="vbody"><span class="tag">Home Inspection</span><h3>i2 Inspections (Inspection Industries)</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 719-2274</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="66"><div class="mono"><span>CG</span></div><div class="vbody"><span class="tag">Landscaping</span><h3>Candelaria, Gardener</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Mission Viejo</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 402-0118</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="86"><div class="mono"><span>RG</span></div><div class="vbody"><span class="tag">Landscaping</span><h3>Ramon, Gardener</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Aliso Viejo and Irvine</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(949) 500-6215</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="71"><div class="mono"><span>HG</span></div><div class="vbody"><span class="tag">Garage Doors</span><h3>Hugo, Garage Door Repair</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 720-6445</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="81"><div class="mono"><span>AL</span></div><div class="vbody"><span class="tag">Locksmith</span><h3>Aharon, Locksmith</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(949) 577-3914</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="78"><div class="mono"><span>ER</span></div><div class="vbody"><span class="tag">Roofing</span><h3>Euro Roofing Company</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(323) 208-2799</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="17"><div class="mono"><span>RV</span></div><div class="vbody"><span class="tag">Remodeling</span><h3>Rodrigo Vasquez, Contractor</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>San Pedro</li><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(949) 836-9858</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="76"><div class="mono"><span>JR</span></div><div class="vbody"><span class="tag">Roofing</span><h3>John, Roof Inspector</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(949) 370-4691</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+<article class="vcard" data-i="88"><div class="mono"><span>RH</span></div><div class="vbody"><span class="tag">Landscaping</span><h3>Rodrigo, Hardscaping</h3><ul class="vlines"><li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(714) 296-0556</li></ul></div><div class="vbtns"><button class="btn btn-ghost" data-act="info">Get Info</button><button class="btn btn-primary" data-act="hcc">Concierge</button></div></article>
+    </div>
+  </div>
+</section>
+<div class="note"><div class="wrap">Vendors are listed from our own records and are not yet vetted or guaranteed by Leo Chen Real Estate Group. Check licenses, insurance and written terms before you hire anyone.</div></div>
+</main>
+
+<div class="modal" id="m-info" role="dialog" aria-modal="true" aria-labelledby="i-name"><div class="panel">
+  <button class="close" data-close aria-label="Close">&times;</button>
+  <span class="eyebrow" id="i-cat"></span>
+  <h2 id="i-name"></h2>
+  <h4>About</h4>
+  <p id="i-about"></p>
+  <h4>Contact</h4>
+  <ul class="contact" id="i-contact"></ul>
+  <button class="btn btn-primary" id="i-hcc">Use the Concierge</button>
+</div></div>
+
+<div class="modal" id="m-hcc" role="dialog" aria-modal="true" aria-labelledby="h-title"><div class="panel">
+  <button class="close" data-close aria-label="Close">&times;</button>
+  <span class="eyebrow">Home Care Concierge</span>
+  <h2 id="h-title">Tell us what your home needs.</h2>
+  <p>The Home Care Concierge is the easy way to hire a pro. You say what you need, and we find a vendor we hold accountable. That makes them safer to hire, and you may get a discount or a service perk.</p>
+  <h4>How it works</h4>
+  <ol class="steps">
+    <li>You tell us the job, from a leaky faucet to a full remodel.</li>
+    <li>We pass your request to the vendor.</li>
+    <li>The vendor follows up with you directly.</li>
+  </ol>
+  <p id="h-for"></p>
+  <a class="btn btn-primary" id="h-go" href="#" target="_blank" rel="noopener noreferrer">Get Started</a>
+</div></div>
+
+<footer class="site-ft">
+  <div class="wrap">
+    <div class="ft-logos">
+      <a href="https://leochenre.com/" target="_blank" rel="noopener noreferrer"><img class="lc" src="/assets/lcre-logo-white.png" alt="Leo Chen Real Estate Group" width="532" height="150" loading="lazy"></a>
+      <img class="rb" src="/assets/real-brokered-by.png" alt="Brokered by REAL Broker" width="518" height="200" loading="lazy">
+    </div>
+    <p style="margin-bottom:20px"><a href="tel:+19492382346" target="_blank" rel="noopener noreferrer">+1(949) 238-2346</a> &nbsp;|&nbsp; <a href="mailto:leo@leochenre.com" target="_blank" rel="noopener noreferrer">leo@leochenre.com</a> &nbsp;|&nbsp; Irvine, CA</p>
+    <div class="ft-legal">
+      <p class="broker">Leo Chen Real Estate Group :: REAL Broker | CALBRE 01958853</p>
+      <p>Copyright 2026 Leo Chen Real Estate Group. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+var V={"69": {"id": 69, "name": "Oscar Chilel Building Services", "cat": "Handyman", "about": "Handyman serving Costa Mesa and Irvine. Also does: drywall, painting, remodeling, repairs, windows glass. Worked with before (last in October 2026).", "area": "Costa Mesa and Irvine", "phone": "(949) 200-0605", "tel": "9492000605", "email": "chilellopez@gmail.com", "web": "", "contact": ""}, "68": {"id": 68, "name": "Lupe Munoz House Cleaning", "cat": "House Cleaning", "about": "House Cleaning serving Costa Mesa and Mission Viejo. Also does: deep cleaning, window cleaning. Worked with before (last in September 2026).", "area": "Costa Mesa and Mission Viejo", "phone": "(714) 497-5183", "tel": "7144975183", "email": "guadalupemunoz40@yahoo.com", "web": "", "contact": ""}, "70": {"id": 70, "name": "Eclipse Appliance Installation", "cat": "Appliance Installation", "about": "Appliance Installation serving Irvine. CSLB license 1030833, current and active (checked Dec 2026). Worked with before (last in July 2026).", "area": "Irvine", "phone": "(949) 200-0579", "tel": "9492000579", "email": "", "web": "", "contact": ""}, "80": {"id": 80, "name": "Urgent Garage Doors", "cat": "Garage Doors", "about": "Garage Doors vendor in the Orange County area. Worked with before (last in December 2025).", "area": "", "phone": "(714) 342-0467", "tel": "7143420467", "email": "", "web": "", "contact": ""}, "57": {"id": 57, "name": "877 Termite", "cat": "Termite & Pest", "about": "Termite & Pest serving Orange County (Santa Ana). Also does: fumigation, home inspection, termite inspection, termite repair. CSLB licenses 1161976 and 771813, both current and active (checked Dec 2026). Worked with before (last in September 2025).", "area": "Orange County (Santa Ana)", "phone": "(714) 326-5350", "tel": "7143265350", "email": "beau@877termite.com", "web": "https://www.877termite.com", "contact": ""}, "60": {"id": 60, "name": "HomeTeam Inspection Service", "cat": "Home Inspection", "about": "Home Inspection serving Long Beach and Orange County. Worked with before (last in September 2025).", "area": "Long Beach and Orange County", "phone": "(949) 350-5128", "tel": "9493505128", "email": "cluckett@hometeam.com", "web": "https://hometeam.com/southwest-oc/", "contact": ""}, "59": {"id": 59, "name": "A-1 Bonded Termite", "cat": "Termite & Pest", "about": "Termite & Pest vendor in the Orange County area. Also does: termite inspection. Worked with before (last in February 2025).", "area": "", "phone": "", "tel": "", "email": "a1email@a1bondedtermite.com", "web": "https://a1bondedtermite.com", "contact": ""}, "58": {"id": 58, "name": "Accurate Termite and Pest Control", "cat": "Termite & Pest", "about": "Termite & Pest vendor in the Orange County area. Also does: termite inspection. CSLB license 850092, current and active (checked Dec 2026). Worked with before (last in January 2025).", "area": "", "phone": "", "tel": "", "email": "workorders@accuratetermitecontrol.com", "web": "https://termitepro.us", "contact": ""}, "67": {"id": 67, "name": "Flushman Repair", "cat": "Plumbing", "about": "Plumbing vendor in the Orange County area. Worked with before (last in December 2024).", "area": "", "phone": "(562) 881-1999", "tel": "5628811999", "email": "flushmanrepair@gmail.com", "web": "", "contact": ""}, "6": {"id": 6, "name": "PB Plumbing", "cat": "Plumbing", "about": "Plumbing serving Long Beach. Also does: emergency plumbing. Worked with before (last in July 2024).", "area": "Long Beach", "phone": "(424) 800-1833", "tel": "4248001833", "email": "pbplumbing33@yahoo.com", "web": "", "contact": ""}, "77": {"id": 77, "name": "Roofer On The Side", "cat": "Roofing", "about": "Roofing vendor in the Orange County area. Worked with before (last in September 2022).", "area": "", "phone": "(714) 552-0809", "tel": "7145520809", "email": "magdio87@yahoo.com", "web": "", "contact": ""}, "53": {"id": 53, "name": "i2 Inspections (Inspection Industries)", "cat": "Home Inspection", "about": "Home Inspection vendor in the Orange County area. Worked with before (last in October 2021).", "area": "", "phone": "(714) 719-2274", "tel": "7147192274", "email": "Jerry@i2inspections.com", "web": "http://www.homegauge.com/shgi/i2/", "contact": ""}, "66": {"id": 66, "name": "Candelaria, Gardener", "cat": "Landscaping", "about": "Landscaping serving Mission Viejo. Also does: irrigation estimate, sprinkler assessment. Worked with before (last in September 2026).", "area": "Mission Viejo", "phone": "(714) 402-0118", "tel": "7144020118", "email": "", "web": "", "contact": ""}, "86": {"id": 86, "name": "Ramon, Gardener", "cat": "Landscaping", "about": "Landscaping serving Aliso Viejo and Irvine. Worked with before (last in December 2026).", "area": "Aliso Viejo and Irvine", "phone": "(949) 500-6215", "tel": "9495006215", "email": "", "web": "", "contact": ""}, "71": {"id": 71, "name": "Hugo, Garage Door Repair", "cat": "Garage Doors", "about": "Garage Doors vendor in the Orange County area. Worked with before (last in July 2024).", "area": "", "phone": "(714) 720-6445", "tel": "7147206445", "email": "", "web": "", "contact": ""}, "81": {"id": 81, "name": "Aharon, Locksmith", "cat": "Locksmith", "about": "Locksmith vendor in the Orange County area. Worked with before (last in July 2024).", "area": "", "phone": "(949) 577-3914", "tel": "9495773914", "email": "", "web": "", "contact": ""}, "78": {"id": 78, "name": "Euro Roofing Company", "cat": "Roofing", "about": "Roofing vendor in the Orange County area. Quoted a job for us (last in February 2023).", "area": "", "phone": "(323) 208-2799", "tel": "3232082799", "email": "euroroofing@gmail.com", "web": "", "contact": ""}, "17": {"id": 17, "name": "Rodrigo Vasquez, Contractor", "cat": "Remodeling", "about": "Remodeling serving San Pedro. Quoted a job for us (last in April 2024).", "area": "San Pedro", "phone": "(949) 836-9858", "tel": "9498369858", "email": "rod@rivostat.com", "web": "https://rivostat.com", "contact": ""}, "76": {"id": 76, "name": "John, Roof Inspector", "cat": "Roofing", "about": "Roofing vendor in the Orange County area. Also does: roof inspection. Worked with before (last in September 2022).", "area": "", "phone": "(949) 370-4691", "tel": "9493704691", "email": "", "web": "", "contact": ""}, "88": {"id": 88, "name": "Rodrigo, Hardscaping", "cat": "Landscaping", "about": "Landscaping vendor in the Orange County area. Also does: hardscape. Quoted a job for us (last in April 2024).", "area": "", "phone": "(714) 296-0556", "tel": "7142960556", "email": "", "web": "", "contact": ""}};
+var cur=null,lastBtn=null;
+function $(i){return document.getElementById(i)}
+function open_(id,btn){lastBtn=btn;$(id).classList.add('open');$(id).querySelector('.close').focus()}
+function closeAll(){document.querySelectorAll('.modal.open').forEach(function(m){m.classList.remove('open')});if(lastBtn)lastBtn.focus()}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+function showInfo(id,btn){
+  var v=V[id];cur=v;
+  $('i-cat').textContent=v.cat;$('i-name').textContent=v.name;$('i-about').textContent=v.about;
+  var c='';
+  if(v.phone)c+='<li><b>Phone:</b> <a href="tel:'+v.tel+'" target="_blank" rel="noopener noreferrer">'+esc(v.phone)+'</a></li>';
+  if(v.email)c+='<li><b>Email:</b> <a href="mailto:'+esc(v.email)+'" target="_blank" rel="noopener noreferrer">'+esc(v.email)+'</a></li>';
+  if(v.web)c+='<li><b>Website:</b> <a href="'+esc(v.web)+'" target="_blank" rel="noopener noreferrer">Visit website</a></li>';
+  if(v.area)c+='<li><b>Area:</b> '+esc(v.area)+'</li>';
+  $('i-contact').innerHTML=c||'<li>No contact details on file yet. Use the Concierge and we will reach out.</li>';
+  open_('m-info',btn);
+}
+function showHcc(id,btn){
+  var v=V[id];cur=v;
+  $('h-for').innerHTML='Request for: <b>'+esc(v.name)+'</b> ('+esc(v.cat)+')';
+  $('h-go').href='mailto:leo@leochenre.com?subject='+encodeURIComponent('Home Care Concierge request: '+v.name)+'&body='+encodeURIComponent('Hi Leo, I need help with: '+v.cat+' (vendor: '+v.name+').\n\nWhat I need done:\n\nMy name, phone and address:\n');
+  open_('m-hcc',btn);
+}
+$('grid').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-act]');if(!b)return;
+  var id=b.closest('.vcard').getAttribute('data-i');
+  b.getAttribute('data-act')==='info'?showInfo(id,b):showHcc(id,b);
+});
+$('i-hcc').addEventListener('click',function(){var b=lastBtn;closeAll();showHcc(Object.keys(V).filter(function(k){return V[k]===cur})[0],b)});
+document.querySelectorAll('.modal').forEach(function(m){m.addEventListener('click',function(e){if(e.target===m||e.target.hasAttribute('data-close'))closeAll()})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+</script>
+</body>
+</html>
