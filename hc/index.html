@@ -56,8 +56,8 @@ p,li{text-wrap:pretty}
 .btn-sm{padding:11px 20px;font-size:var(--t-s)}
 .cta{margin:48px 0 0;text-align:center}
 .smp{display:inline-block;font-size:var(--t-xs);font-weight:700;line-height:1.3;color:#8a4310;background:#fdebdc;padding:3px 9px;border-radius:6px}
-.stars{color:var(--blue);letter-spacing:.12em;font-size:1rem;line-height:1}
-.dk .stars,.dkcard .stars{color:var(--blue-mid)}
+/* five gold stars, drawn as a picture so they are not read as text */
+.stars{display:inline-block;width:5.5em;height:1em;font-size:1rem;vertical-align:-.14em;background:#fbbc04;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 20'%3E%3Cpath d='M10 1.2l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.5l6-.8z'/%3E%3C/svg%3E") left center/1.1em 1em repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 20'%3E%3Cpath d='M10 1.2l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.5l6-.8z'/%3E%3C/svg%3E") left center/1.1em 1em repeat-x}
 .ava{display:none;width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 12%;flex:none}
 .n{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:var(--t-s);margin-bottom:14px}
 
@@ -118,14 +118,15 @@ h1 .h1b{display:block;font-size:var(--t-l);line-height:1.28;font-weight:700;colo
 .stats li{border-top:2px solid var(--ink);padding-top:14px;font-size:var(--t-s);line-height:1.45}
 .stats li:first-child{grid-column:span 2}
 .stats b{display:block;font-size:2.1rem;line-height:1.1;letter-spacing:-.035em;color:var(--blue);margin-bottom:4px;font-weight:800}
+.stats b .stars{font-size:1.9rem;margin-left:.4em;vertical-align:-.1em}
 .wall{columns:3;column-gap:20px}
 .rev{break-inside:avoid;margin:0 0 20px;padding:26px;background:#fff;border-radius:16px;border:1px solid rgba(13,20,35,.10);box-shadow:var(--shadow)}
 .rev blockquote{color:var(--ink);margin:10px 0 14px;font-size:.95rem;line-height:1.6}
 .rev figcaption{font-size:var(--t-s);color:var(--muted);line-height:1.4}
 .rev figcaption b{color:var(--ink);display:block}
-.morerev{text-align:center;margin:8px 0 0}
-.btn2{display:inline-flex;align-items:center;font-weight:700;color:var(--crimson);background:#fff;border:1.5px solid var(--crimson);padding:12px 26px;border-radius:8px;font-size:.92rem;line-height:1.3;text-decoration:none;box-shadow:0 1px 2px rgba(13,20,35,.05),0 12px 24px -14px rgba(13,20,35,.3);transition:transform .2s ease,box-shadow .2s ease}
-.btn2:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(13,20,35,.05),0 18px 30px -14px rgba(13,20,35,.4)}
+.morerev{text-align:center;margin:10px 0 0;font-size:var(--t-s)}
+.morerev a{color:var(--grey,#4c4d4f);font-weight:400;text-decoration:underline;text-underline-offset:3px}
+.morerev a:hover{color:var(--ink,#242a3d)}
 .under{font-size:var(--t-s);color:var(--muted);text-align:center;max-width:44em;margin:28px auto 0;text-wrap:balance}
 
 /* what you get: three rows with a picture tile, then a dark band with the rest */
@@ -295,6 +296,7 @@ details p{margin:10px 0 0;max-width:40em}
   .proof .top{margin-bottom:36px}
   .stats{gap:22px 20px}
   .stats b{font-size:1.5rem}
+  .stats b .stars{font-size:1.35rem}
   .wall{columns:1}
   .rev{padding:22px}
   .vrow h3,.req h3{font-size:1.4rem}
@@ -319,7 +321,7 @@ details p{margin:10px 0 0;max-width:40em}
   .sticky .btn{padding:10px 16px;font-size:var(--t-xs);flex:none;max-width:60%;text-wrap:balance}
   .site-ft{padding-bottom:104px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.btn2,.sticky,summary::after{transition:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.sticky,summary::after{transition:none}
   .js .rv,.js .rise{opacity:1;transform:none;transition:none;animation:none}}
 </style>
 </head>
@@ -337,7 +339,7 @@ details p{margin:10px 0 0;max-width:40em}
   <div class="wrap">
     <div class="grid">
       <div class="copy">
-        <p class="rating"><img class="ava" src="/assets/img/leo-chen-900.jpg" alt="" width="900" height="1350"><span class="rt"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Rated 4.8 out of 5 stars across 49 Google reviews.</span></p>
+        <p class="rating"><img class="ava" src="/assets/img/leo-chen-900.jpg" alt="" width="900" height="1350"><span class="rt"><span class="stars" aria-hidden="true"></span> Rated 4.8 out of 5 stars across 78 reviews.</span></p>
         <h1><span class="h1a">A smarter way to care for your home.</span><span class="h1b">Keep your biggest investment in top shape, with our trusted vendors.</span></h1>
         <p class="sub">Tired of wasting hours searching for a pro, waiting days for a quote and wondering if you are overpaying? Tell our concierge team what your home needs. Our trusted local expert reaches out within 24 to 48 hours, so you can get a quote and get it fixed.</p>
         <div class="btns"><a class="btn" id="herobtn" href="#join">Join and get my Home Health Check</a></div>
@@ -377,7 +379,7 @@ details p{margin:10px 0 0;max-width:40em}
 <section class="strip soft">
   <div class="wrap">
     <figure class="q">
-      <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      <span class="stars" aria-hidden="true"></span>
       <blockquote>"He had handyman and general contractor resources that were reliable, did good work and much appreciated."</blockquote>
       <figcaption><cite>Kathy P., rental property owner</cite></figcaption>
     </figure>
@@ -418,10 +420,10 @@ details p{margin:10px 0 0;max-width:40em}
     <div class="top">
       <div>
         <h2>Get the contacts Leo's clients call reliable, professional and experienced</h2>
-        <p class="lead">Leo's clients rate his work 4.8 out of 5 stars across 49 Google reviews. These nine wrote about the people he sent them, how fast he answered and how he followed up.</p>
+        <p class="lead">Leo's clients rate his work 4.8 out of 5 stars across 78 reviews. These nine wrote about the people he sent them, how fast he answered and how he followed up.</p>
       </div>
       <ul class="stats">
-        <li><b>4.8 stars</b>across 49 Google reviews</li>
+        <li><b>4.8 stars<span class="stars" aria-hidden="true"></span></b>across 78 reviews</li>
         <li><b>$25 million+</b>in closed home sales, across 20 recent sales</li>
         <li><b>58</b>sales and leases since 2019</li>
         <li><b>10+</b>years helping clients buy, sell and lease homes for investment</li>
@@ -429,17 +431,17 @@ details p{margin:10px 0 0;max-width:40em}
       </ul>
     </div>
     <div class="wall">
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"Highly recommend Leo. He worked with us on our rental property and was very detailed and thorough. He had handyman and general contractor resources that were reliable, did good work and much appreciated."</blockquote><figcaption><b>Kathy P.</b>Rental property owner, Google review</figcaption></figure>
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"He even checked in on us when we first moved in. Also, he worked out some small projects with the landlord that made our lives easier."</blockquote><figcaption><b>Susan Tsai</b>Tenant, Google review</figcaption></figure>
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"Very thorough, knowledgeable and had a lot of great contacts to help with anything I needed."</blockquote><figcaption><b>Aaron G.</b>Buyer, Google review</figcaption></figure>
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"Leo assured me that if I have any questions or need any information about finding the right person to do a job? I can always contact him. Leo has proven that to me by connecting me to professional and experienced people to assist me in the task at hand."</blockquote><figcaption><b>Kristine F.</b>Buyer, Google review</figcaption></figure>
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"It was a great pleasure to meet Leo Chen, he was an excellent Real Estate agent, kind, attentive and above all he was one of those who responded as soon as possible."</blockquote><figcaption><b>Mayra P. J</b>Client, Google review</figcaption></figure>
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"He and his team have great follow up and service."</blockquote><figcaption><b>Nailah Khan</b>Client, Google review</figcaption></figure>
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"Need an accountant? Leo knows someone. Need to build an estate or Trust? Leo has a connection. Need a lawyer? Leo can refer you. He has all of the answers to your questions, and so many resources and great connections."</blockquote><figcaption><b>Florence N.</b>Buyer, Google review</figcaption></figure>
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"There were many speed bumps along the way, but Leo would not only take care of it, but he would call and made sure that we are ok."</blockquote><figcaption><b>Jimmy Nguyen</b>Buyer, Google review</figcaption></figure>
-        <figure class="rev"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"No matter how many times we emailed or called him he always responded promptly."</blockquote><figcaption><b>Michelle Pestritto</b>Tenant, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"Highly recommend Leo. He worked with us on our rental property and was very detailed and thorough. He had handyman and general contractor resources that were reliable, did good work and much appreciated."</blockquote><figcaption><b>Kathy P.</b>Rental property owner, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"He even checked in on us when we first moved in. Also, he worked out some small projects with the landlord that made our lives easier."</blockquote><figcaption><b>Susan Tsai</b>Tenant, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"Very thorough, knowledgeable and had a lot of great contacts to help with anything I needed."</blockquote><figcaption><b>Aaron G.</b>Buyer, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"Leo assured me that if I have any questions or need any information about finding the right person to do a job? I can always contact him. Leo has proven that to me by connecting me to professional and experienced people to assist me in the task at hand."</blockquote><figcaption><b>Kristine F.</b>Buyer, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"It was a great pleasure to meet Leo Chen, he was an excellent Real Estate agent, kind, attentive and above all he was one of those who responded as soon as possible."</blockquote><figcaption><b>Mayra P. J</b>Client, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"He and his team have great follow up and service."</blockquote><figcaption><b>Nailah Khan</b>Client, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"Need an accountant? Leo knows someone. Need to build an estate or Trust? Leo has a connection. Need a lawyer? Leo can refer you. He has all of the answers to your questions, and so many resources and great connections."</blockquote><figcaption><b>Florence N.</b>Buyer, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"There were many speed bumps along the way, but Leo would not only take care of it, but he would call and made sure that we are ok."</blockquote><figcaption><b>Jimmy Nguyen</b>Buyer, Google review</figcaption></figure>
+        <figure class="rev"><span class="stars" aria-hidden="true"></span><blockquote>"No matter how many times we emailed or called him he always responded promptly."</blockquote><figcaption><b>Michelle Pestritto</b>Tenant, Google review</figcaption></figure>
       </div>
-    <p class="morerev"><a class="btn2" href="https://leochenre.com/reviews" target="_blank" rel="noopener noreferrer">Read more reviews</a></p>
+    <p class="morerev"><a href="https://leochenre.com/reviews" target="_blank" rel="noopener noreferrer">Read more reviews</a></p>
     <p class="under">OC Home Club is new, so you would be one of its first members. These reviews are from Leo's real estate clients.</p>
     <p class="cta"><a class="btn" href="#join">Join and get my Home Health Check</a></p>
   </div>
@@ -607,7 +609,7 @@ details p{margin:10px 0 0;max-width:40em}
         <h2>Keep your biggest investment in top shape, starting this week</h2>
         <p class="sub">Join OC Home Club today. You get your Home Health Check, email reminders and suggestions, our list of trusted local vendors and the right expert when you need one.</p>
         <blockquote>"Leo has proven that to me by connecting me to professional and experienced people to assist me in the task at hand." Kristine F.</blockquote>
-        <p class="rate"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Rated 4.8 out of 5 stars across 49 Google reviews.</p>
+        <p class="rate"><span class="stars" aria-hidden="true"></span> Rated 4.8 out of 5 stars across 78 reviews.</p>
       </div>
       <div class="dkcard">
         <h3>What happens next</h3>
