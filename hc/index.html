@@ -39,7 +39,7 @@
   --t-xl:2.3rem; --t-l:1.45rem; --t-m:1.15rem; --t-s:.85rem; --t-xs:.74rem;
   --sys:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
 }
-html{font-size:18px;scroll-behavior:smooth;scroll-padding-top:96px}
+html{font-size:18px;scroll-behavior:smooth;scroll-padding-top:124px}
 *{margin:0;padding:0;box-sizing:border-box}
 [hidden]{display:none !important}
 body{background:var(--page);color:var(--text);line-height:1.7;font-family:var(--sys);overflow-x:hidden}
@@ -78,8 +78,10 @@ p,li{text-wrap:pretty}
 
 /* top bar: logo left, button right */
 nav{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 6px 24px rgba(13,20,35,.10)}
-nav .bar{max-width:1168px;margin:0 auto;padding:0 24px;height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand img{width:236px}
+nav .bar{max-width:1168px;margin:0 auto;padding:16px 24px;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{flex:0 1 472px;min-width:0;display:block}
+.brand img{display:block;width:100%;height:auto}
+nav .btn{flex:none}
 
 /* hero: dark band, words left, picture card right */
 .hero{padding:72px 0 80px}
@@ -305,8 +307,8 @@ details p{margin:10px 0 0;max-width:40em}
 @media(max-width:640px){
   :root{--pad:48px;--t-xl:1.65rem}
   .wrap{padding:0 16px}
-  nav .bar{height:60px;padding:0 16px}
-  .brand img{width:176px}
+  html{scroll-padding-top:96px}
+  nav .bar{min-height:60px;padding:9px 16px}
   h2{margin-bottom:28px}
   .get h2{margin-bottom:32px}
   .hero{padding:36px 0 44px}
