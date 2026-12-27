@@ -197,11 +197,18 @@ h2 + .vrow{margin-top:0}
 .req{background:var(--blue);color:#fff;border-radius:24px;padding:56px;text-align:center;box-shadow:var(--shadow)}
 .req h3{color:#fff;font-size:1.7rem;line-height:1.15;letter-spacing:-.03em;font-weight:800;margin-bottom:14px}
 .req p{margin:0 auto;font-size:1.15rem;line-height:1.55;max-width:38em}
+.req figure{margin:0}
+.req .stars{font-size:1.25rem;margin-bottom:16px}
+.req blockquote{margin:0 auto;font-size:1.15rem;line-height:1.55;max-width:38em;font-weight:600;color:#fff;text-wrap:balance}
+.req figcaption{margin-top:16px;font-size:var(--t-s);line-height:1.4;color:#dbe6f1}
+.req figcaption b{color:#fff;margin-right:.35em}
 .mine{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:56px}
 .mine p{margin:0}
 .sign{grid-column:1 / -1;display:flex;align-items:center;gap:14px;margin-top:28px;font-size:var(--t-s);color:var(--muted);line-height:1.4}
 .sign img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:center 12%}
 .sign b{display:block;color:var(--ink);font-size:1rem}
+.sign a{color:inherit;text-decoration:none}
+.sign a:hover,.sign a:focus-visible{text-decoration:underline}
 
 /* how it works */
 .steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:56px}
@@ -343,7 +350,7 @@ details p{margin:10px 0 0;max-width:40em}
   .grid5{grid-template-columns:1fr;gap:32px}
   .grid5 .item:last-child{grid-column:auto}
   .req{padding:32px 22px;border-radius:var(--radius)}
-  .req p{font-size:1rem}
+  .req p,.req blockquote{font-size:1rem}
   .mine{grid-template-columns:1fr;gap:20px 0;margin-top:36px}
   .plans{grid-template-columns:1fr}
   .plan{padding:32px 22px}
@@ -494,6 +501,22 @@ details p{margin:10px 0 0;max-width:40em}
     <div class="vrow">
       <div class="vis" aria-hidden="true">
         <div class="ui">
+          <div class="top"><b>Tell us what you need</b><span class="smp">Sample</span></div>
+          <div class="chips">
+            <span>Handyman and repairs</span><span class="on">Plumbing and water</span><span>Roof and outside</span><span>Heating and cooling</span><span>Electrical and lighting</span><span>Appliances</span><span>Pests and termites</span><span>Floors and painting</span><span>Yard and garden</span><span>Remodeling</span><span>Cleaning</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M17 11l2 2 4-4"/></svg></span>
+        <h3>Skip the hours of searching.</h3>
+        <p>You get personalized local vendors who are trusted and accountable. Our concierge team matches your request to the right one from our list of 20. Each one is accountable to us, because we send them business. You choose who you hire.</p>
+      </div>
+    </div>
+
+    <div class="vrow flip">
+      <div class="vis" aria-hidden="true">
+        <div class="ui">
           <div class="top"><b>Look at these first</b><span class="smp">Sample</span></div>
           <div class="row"><i></i>Water heater</div>
           <div class="row"><i></i>Gutters, downspouts and drainage</div>
@@ -509,7 +532,7 @@ details p{margin:10px 0 0;max-width:40em}
       </div>
     </div>
 
-    <div class="vrow flip">
+    <div class="vrow">
       <div class="vis" aria-hidden="true">
         <div class="ui">
           <div class="top"><b>OC Home Club</b><span class="smp">Sample</span></div>
@@ -524,22 +547,6 @@ details p{margin:10px 0 0;max-width:40em}
         <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
         <h3>Hear about it before it breaks.</h3>
         <p>Our concierge team emails you reminders as well as suggestions, so you know what needs attention before the weather turns. The suggestions point out upgrades worth doing for your home's value, safety or comfort.</p>
-      </div>
-    </div>
-
-    <div class="vrow">
-      <div class="vis" aria-hidden="true">
-        <div class="ui">
-          <div class="top"><b>Tell us what you need</b><span class="smp">Sample</span></div>
-          <div class="chips">
-            <span>Handyman and repairs</span><span class="on">Plumbing and water</span><span>Roof and outside</span><span>Heating and cooling</span><span>Electrical and lighting</span><span>Appliances</span><span>Pests and termites</span><span>Floors and painting</span><span>Yard and garden</span><span>Remodeling</span><span>Cleaning</span>
-          </div>
-        </div>
-      </div>
-      <div>
-        <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M17 11l2 2 4-4"/></svg></span>
-        <h3>Skip the hours of searching.</h3>
-        <p>You get personalized local vendors who are trusted and accountable. Our concierge team matches your request to the right one from our list of 20. Each one is accountable to us, because we send them business. You choose who you hire.</p>
       </div>
     </div>
   </div>
@@ -560,8 +567,11 @@ details p{margin:10px 0 0;max-width:40em}
 <section class="story">
   <div class="wrap">
     <div class="req">
-        <h3>A real request</h3>
-        <p>A client needed a custom glass shower enclosure and door installed, and could not find anyone to do it. Leo gave them our contractor, who took care of it right away.</p>
+        <figure>
+          <span class="stars" aria-hidden="true"></span>
+          <blockquote>"Leo assured me that if I have any questions or need any information about finding the right person to do a job? I can always contact him. Leo has proven that to me by connecting me to professional and experienced people to assist me in the task at hand."</blockquote>
+          <figcaption><b>Kristine F.</b> Buyer, Google review</figcaption>
+        </figure>
       </div>
     <div class="mine">
         <div>
@@ -572,7 +582,7 @@ details p{margin:10px 0 0;max-width:40em}
         <h3>Why I started OC Home Club</h3>
         <p>My clients trust me and kept asking me for vendors, so I kept a list of the ones I trust. I want to give my clients my best resources, so they can skip the hours of searching. OC Home Club opens that list, and our concierge team, to you. You can think of me if you are considering a move. In the meantime, we help you maintain your home, because I want you to live there without problems.</p>
         </div>
-        <div class="sign"><img src="/assets/img/leo-chen-900.jpg" alt="" width="900" height="1350" loading="lazy"><span><b>Leo Chen</b>Leo Chen Real Estate Group</span></div>
+        <div class="sign"><img src="/assets/img/leo-chen-900.jpg" alt="" width="900" height="1350" loading="lazy"><a href="https://leochenre.com" target="_blank" rel="noopener noreferrer"><b>Leo Chen</b>Leo Chen Real Estate Group</a></div>
     </div>
   </div>
 </section>
