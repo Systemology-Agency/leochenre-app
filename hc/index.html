@@ -59,7 +59,8 @@ p,li{text-wrap:pretty}
 /* five gold stars, drawn as a picture so they are not read as text */
 .stars{display:inline-block;width:5.5em;height:1em;font-size:1rem;vertical-align:-.14em;background:#fbbc04;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 20'%3E%3Cpath d='M10 1.2l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.5l6-.8z'/%3E%3C/svg%3E") left center/1.1em 1em repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 20'%3E%3Cpath d='M10 1.2l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L1.4 7.5l6-.8z'/%3E%3C/svg%3E") left center/1.1em 1em repeat-x}
 .ava{display:none;width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 12%;flex:none}
-.n{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:var(--t-s);margin-bottom:14px}
+.n{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;margin-bottom:14px}
+.n svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
 /* top bar: logo left, button right */
 nav{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 6px 24px rgba(13,20,35,.10)}
@@ -463,7 +464,7 @@ details p{margin:10px 0 0;max-width:40em}
         </div>
       </div>
       <div>
-        <span class="n">1</span>
+        <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg></span>
         <h3>Know what to fix first.</h3>
         <p>Your Home Health Check covers 14 parts of your home and takes a few minutes. You can answer "Not sure" on any part. Our concierge team emails you a short list of what to look at first.</p>
       </div>
@@ -481,7 +482,7 @@ details p{margin:10px 0 0;max-width:40em}
         </div>
       </div>
       <div>
-        <span class="n">2</span>
+        <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
         <h3>Hear about it before it breaks.</h3>
         <p>Our concierge team emails you reminders as well as suggestions, so you know what needs attention before the weather turns. The suggestions point out upgrades worth doing for your home's value, safety or comfort.</p>
       </div>
@@ -497,7 +498,7 @@ details p{margin:10px 0 0;max-width:40em}
         </div>
       </div>
       <div>
-        <span class="n">3</span>
+        <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M17 11l2 2 4-4"/></svg></span>
         <h3>Skip the hours of searching.</h3>
         <p>You get personalized local vendors who are trusted and accountable. Our concierge team matches your request to the right one from our list of 20. Each one is accountable to us, because we send them business. You choose who you hire.</p>
       </div>
@@ -506,11 +507,11 @@ details p{margin:10px 0 0;max-width:40em}
   <div class="dk more">
     <div class="wrap">
       <div class="grid5">
-      <div class="item"><span class="n">4</span><h3>Get a call back in 24 to 48 hours.</h3><p>You tell our concierge team once what is going on, and we pass your request to the right kind of expert. The expert reaches out to you, sooner if it is urgent. After the job, we follow up with you to ask how it went.</p></div>
-      <div class="item"><span class="n">5</span><h3>Have a unique question about your home repairs, investments or remodel?</h3><p>Reply to any email with your question, and our concierge team can get on a 1 to 1 call with you.</p></div>
-      <div class="item"><span class="n">6</span><h3>Know what your home is worth.</h3><p>You get a custom digital home valuation every fourth quarter, or a personal on-site evaluation, and you can ask our concierge team for either one any time.</p></div>
-      <div class="item"><span class="n">7</span><h3>Get the discounts we negotiate for members.</h3><p>Our concierge team asks the vendors on our list for member pricing. No discount is promised on any single job.</p></div>
-      <div class="item"><span class="n">8</span><h3>Find everything in one place.</h3><p>Your member page has the vendor list, the request form, the Home Health Check and every past reminder. You sign in with your email and a password.</p></div>
+      <div class="item"><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><h3>Get a call back in 24 to 48 hours.</h3><p>You tell our concierge team once what is going on, and we pass your request to the right kind of expert. The expert reaches out to you, sooner if it is urgent. After the job, we follow up with you to ask how it went.</p></div>
+      <div class="item"><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M10 9.4a2.1 2.1 0 0 1 4.1.6c0 1.4-2.1 1.9-2.1 3.1"/><path d="M12 15.9h.01"/></svg></span><h3>Have a unique question about your home repairs, investments or remodel?</h3><p>Reply to any email with your question, and our concierge team can get on a 1 to 1 call with you.</p></div>
+      <div class="item"><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9.5l9-7 9 7V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 9.6v8.8"/><path d="M14.3 11.6h-3.2a1.2 1.2 0 0 0 0 2.4h1.8a1.2 1.2 0 0 1 0 2.4H9.7"/></svg></span><h3>Know what your home is worth.</h3><p>You get a custom digital home valuation every fourth quarter, or a personal on-site evaluation, and you can ask our concierge team for either one any time.</p></div>
+      <div class="item"><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><path d="M7 7h.01"/></svg></span><h3>Get the discounts we negotiate for members.</h3><p>Our concierge team asks the vendors on our list for member pricing. No discount is promised on any single job.</p></div>
+      <div class="item"><span class="n" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><h3>Find everything in one place.</h3><p>Your member page has the vendor list, the request form, the Home Health Check and every past reminder. You sign in with your email and a password.</p></div>
     </div>
       <p class="cta"><a class="btn" href="#join">Join and get my Home Health Check</a></p>
     </div>
