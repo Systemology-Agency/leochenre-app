@@ -76,10 +76,31 @@ nav .bar{max-width:1168px;margin:0 auto;padding:0 24px;height:76px;display:flex;
 h1 .h1a{display:block;font-size:clamp(2.3rem,4.2vw,3.4rem);line-height:1.05;font-weight:800;text-wrap:balance}
 h1 .h1b{display:block;font-size:var(--t-l);line-height:1.28;font-weight:700;color:var(--blue-mid);margin-top:16px;letter-spacing:-.02em;text-wrap:balance}
 .hero .sub{margin:20px 0 28px;max-width:34em}
-.facts{list-style:none;margin:40px 0 0;padding-top:26px;border-top:1px solid var(--line-dark);display:grid;grid-template-columns:repeat(3,1fr);gap:24px;font-size:var(--t-s);line-height:1.5;color:var(--on-dark);align-self:stretch}
-.facts li{position:relative;padding-top:30px}
-.facts li::before{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
-  background:var(--blue-mid) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23242a3d' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+/* hero points: a three step process, left to right, last step lit red */
+.facts{list-style:none;margin:40px 0 0;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);display:grid;grid-template-columns:repeat(3,1fr);gap:24px;font-size:var(--t-s);line-height:1.5;color:var(--on-dark);align-self:stretch}
+.facts li{position:relative;padding-top:36px}
+.facts .dot{position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--blue-mid);border:2px solid var(--blue-mid)}
+.facts .dot::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23242a3d' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+.facts li:last-child .dot{background:var(--crimson-hi);border-color:var(--crimson-hi);box-shadow:0 0 0 5px rgba(189,67,103,.26),0 0 20px 2px rgba(189,67,103,.75)}
+.facts li:last-child .dot::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")}
+.facts li:not(:last-child)::before,.facts li:not(:last-child)::after{content:"";position:absolute;left:32px;top:11px;height:2px;width:calc(100% - 16px);border-radius:2px}
+.facts li:not(:last-child)::before{background:rgba(255,255,255,.16)}
+.facts li:not(:last-child)::after{background:var(--blue-mid);transform-origin:left center}
+.facts li:nth-child(2)::after{background:linear-gradient(90deg,var(--blue-mid),var(--crimson-hi))}
+.js .facts li{transition:color .5s ease}
+.js .facts .dot{transition:background-color .35s ease,border-color .35s ease,box-shadow .6s ease,transform .35s cubic-bezier(.3,1.5,.5,1)}
+.js .facts .dot::after{transition:opacity .3s ease}
+.js .facts li::after{transition:transform .85s cubic-bezier(.4,0,.2,1)}
+.js .facts:not(.go) li{color:rgba(244,244,245,.62)}
+.js .facts:not(.go) .dot{background:transparent;border-color:rgba(255,255,255,.3);box-shadow:none;transform:scale(.86)}
+.js .facts:not(.go) .dot::after{opacity:0}
+.js .facts:not(.go) li::after{transform:scaleX(0)}
+.js .facts.go li:nth-child(1)::after{transition-delay:.25s}
+.js .facts.go li:nth-child(2),.js .facts.go li:nth-child(2) .dot,.js .facts.go li:nth-child(2) .dot::after{transition-delay:1.05s}
+.js .facts.go li:nth-child(2)::after{transition-delay:1.3s}
+.js .facts.go li:nth-child(3),.js .facts.go li:nth-child(3) .dot,.js .facts.go li:nth-child(3) .dot::after{transition-delay:2.1s}
+.js .facts.go li:last-child .dot{animation:factPulse 1.5s ease-out 2.3s 1}
+@keyframes factPulse{0%{box-shadow:0 0 0 0 rgba(189,67,103,.7),0 0 20px 2px rgba(189,67,103,.75)}100%{box-shadow:0 0 0 16px rgba(189,67,103,0),0 0 20px 2px rgba(189,67,103,.75)}}
 .portrait{background:#fff;border-radius:var(--radius);padding:14px;box-shadow:0 30px 60px -22px rgba(0,0,0,.6)}
 .slides{position:relative;aspect-ratio:5/6;border-radius:10px;overflow:hidden;background:#dfe3e8}
 .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease}
@@ -97,7 +118,7 @@ h1 .h1b{display:block;font-size:var(--t-l);line-height:1.28;font-weight:700;colo
 .pain .ask{font-weight:800;color:var(--ink);font-size:1.5rem;line-height:1.2;letter-spacing:-.03em;margin-bottom:16px}
 .pain .turn{font-weight:700;color:var(--ink);margin:0}
 .tile{padding:0 16px}
-.tile img{border-radius:16px;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 30%;box-shadow:var(--lift)}
+.tile img{border-radius:16px;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;box-shadow:var(--lift)}
 .cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:72px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
 .cmp th{font-size:var(--t-m);letter-spacing:-.015em;text-align:left;padding:26px 32px 18px;font-weight:800;width:50%}
 .cmp th.old,.cmp td.old{background:var(--soft);color:var(--text)}
@@ -277,9 +298,12 @@ details p{margin:10px 0 0;max-width:40em}
   .rating{margin:0 0 14px;font-size:var(--t-xs)}
   .rating .stars{display:block;margin:0 0 2px}
   .ava{display:block}
-  .facts{grid-template-columns:1fr;gap:12px;margin-top:28px;padding-top:22px}
-  .facts li{padding:0 0 0 32px}
-  .facts li:nth-child(3){order:-1}
+  .facts{grid-template-columns:1fr;gap:14px;margin-top:28px;padding-top:22px}
+  .facts li{padding:1px 0 1px 36px;min-height:26px}
+  .facts li:not(:last-child)::before,.facts li:not(:last-child)::after{left:11px;top:29px;bottom:-10px;width:2px;height:auto}
+  .facts li:not(:last-child)::after{transform-origin:center top}
+  .facts li:nth-child(2)::after{background:linear-gradient(180deg,var(--blue-mid),var(--crimson-hi))}
+  .js .facts:not(.go) li::after{transform:scaleY(0)}
   .strip{padding:36px 0}
   .pain .ask{font-size:1.3rem}
   .tile{padding:0}
@@ -345,9 +369,9 @@ details p{margin:10px 0 0;max-width:40em}
         <p class="sub">Tired of wasting hours searching for a pro, waiting days for a quote and wondering if you are overpaying? Tell our concierge team what your home needs. Our trusted local expert reaches out within 24 to 48 hours, so you can get a quote and get it fixed.</p>
         <div class="btns"><a class="btn" id="herobtn" href="#join">Join and get my Home Health Check</a></div>
         <ul class="facts">
-            <li>You start with a Home Health Check that shows you what to fix first.</li>
-            <li>Get your first home repair project fixed.</li>
-            <li>An expert contacts you only after you say yes.</li>
+            <li><span class="dot" aria-hidden="true"></span>You start with a Home Health Check that shows you what to fix first.</li>
+            <li><span class="dot" aria-hidden="true"></span>Get your first home repair project fixed.</li>
+            <li><span class="dot" aria-hidden="true"></span>An expert contacts you after you have sent the request.</li>
           </ul>
       </div>
       <figure class="portrait">
@@ -393,12 +417,12 @@ details p{margin:10px 0 0;max-width:40em}
     <h2>A 30 minute repair should not cost you hours of searching.</h2>
     <div class="grid">
       <div>
-        <p class="ask">Does this sound like your house?</p>
-        <p>Every home has a list, and the list keeps growing. Something small needs fixing, and you do not know if it is urgent or what kind of pro to call. So you search, read reviews and fill out a form, and then you wait.</p>
-        <p>While you wait, the repair stays on your list. A slow drip keeps dripping inside the wall. A cracked roof tile sits through the next rain. The job that was small in the spring is a bigger job by the fall. Now you need someone in a hurry, and you have no way to know if the price is fair.</p>
-        <p class="turn">You can keep your biggest investment in top shape, and you do not have to do it alone.</p>
+        <p class="ask">The repair was supposed to be quick.</p>
+        <p>You had the tools and a free afternoon. Then the part did not fit. After another trip to the store, the afternoon is gone and the repair is still there.</p>
+        <p>So you give up and look for someone to call. You want the right person, a fast quote and a home that works again. There are plenty of names, but you do not know which one to trust. The wrong choice could cost you another day and too much money.</p>
+        <p class="turn">You can keep your biggest investment in top shape, with trusted people to call when something breaks.</p>
       </div>
-      <figure class="tile"><img src="/assets/img/hcp-handyman-sketch.jpg" alt="A handyman fixing a door hinge" width="900" height="1125" loading="lazy"></figure>
+      <figure class="tile"><img src="/assets/img/hcp-problem-sketch.jpg" alt="A homeowner sitting on the floor beside an open toolbox, unsure what to do next" width="1000" height="1000" loading="lazy"></figure>
     </div>
     <table class="cmp">
       <thead><tr><th scope="col" class="old">Before, on your own</th><th scope="col" class="us">After, as a member</th></tr></thead>
@@ -680,6 +704,8 @@ details p{margin:10px 0 0;max-width:40em}
 (function(){
   if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
   document.documentElement.classList.add("js");
+  var facts=document.querySelector(".facts");
+  if(facts){var fo=new IntersectionObserver(function(e){if(e[0].isIntersecting){fo.disconnect();setTimeout(function(){facts.classList.add("go");},900);}},{threshold:.6});fo.observe(facts);}
   [".rating","h1",".hero .sub",".hero .btns",".facts",".portrait"].forEach(function(s,i){
     var el=document.querySelector(s);if(el){el.classList.add("rise");el.style.animationDelay=(i*110)+"ms";}
   });
