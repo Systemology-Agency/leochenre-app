@@ -1,2 +1,6 @@
 User-agent: *
+Allow: /hc/
+Allow: /assets/
 Disallow: /
+
+Sitemap: https://app.leochenre.com/sitemap.xml
