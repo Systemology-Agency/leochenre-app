@@ -261,37 +261,41 @@ h2{margin-bottom:12px}
     <a class="logo" href="https://leochenre.com/" target="_blank" rel="noopener noreferrer"><img src="/assets/lcre-logo-4c.png" alt="Leo Chen Real Estate Group" width="365" height="103"></a>
     
   </div>
-</header><style>body{{background:var(--soft)}}.fwrap{max-width:640px;margin:0 auto;padding:36px 20px 70px}
-.kick{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson)}
+</header><style>body{background:var(--soft)}.fwrap{max-width:640px;margin:0 auto;padding:36px 20px 70px}
 .fcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:32px}
-.track{height:8px;background:var(--line);border-radius:99px;margin:8px 0 18px}.fill{height:100%;width:0;background:var(--crimson);border-radius:99px;transition:width .25s}
-.fcard .step{display:none;border:0;padding:0;margin:0;min-width:0;background:none;box-shadow:none}.fcard .step.on{display:block}legend{font-weight:800;font-size:1.45rem;line-height:1.3;color:var(--ink);margin-bottom:18px;padding:0}
-.fcard input[type=text],.fcard select,.fcard textarea{width:100%;box-sizing:border-box;font:inherit;padding:14px;border:1px solid var(--line);border-radius:12px}
-.opt{display:flex;align-items:center;gap:12px;border:2px solid var(--line);border-radius:14px;padding:15px 18px;margin-bottom:10px;cursor:pointer;font-weight:600}
+.fcard h2{margin:0 0 6px}.fcard .q{display:block;border:0;padding:0;margin:22px 0 0;min-width:0}.fcard .q[hidden]{display:none}
+.fcard .q>span,.fcard legend{display:block;font-weight:700;color:var(--ink);margin-bottom:8px;padding:0}
+.fcard input[type=text],.fcard input[type=email],.fcard select,.fcard textarea{width:100%;box-sizing:border-box;font:inherit;padding:14px;border:1px solid var(--line);border-radius:12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}.opt{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;font-weight:600}
 .opt:hover{border-color:var(--teal)}.opt:has(input:checked){border-color:var(--teal);background:var(--teal-soft)}.opt input{accent-color:var(--teal)}
-.nav-row{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:12px}.nav-row button{border:0;cursor:pointer;font:inherit;font-weight:700}.nav-row .back{background:none;color:var(--muted);min-height:44px}
-.after{display:none}.copy{white-space:pre-wrap;background:var(--soft);padding:16px;border-radius:12px}</style>
-<main class="fwrap"><div class="kick" id="request-count"></div><div class="track"><div class="fill" id="request-fill"></div></div><div class="fcard">
-<form id="request-f" novalidate><fieldset class="step on" id="request-welcome"><legend><h1>Tell us what you need</h1></legend><p>We read every request ourselves.</p></fieldset><fieldset><legend>What do you need help with?</legend><select name="category" required><option value="">Pick one</option><option>Handyman and repairs</option><option>Plumbing and water</option><option>Roof and outside</option><option>Heating and cooling</option><option>Electrical and lighting</option><option>Appliances</option><option>Pests and termites</option><option>Floors and painting</option><option>Yard and garden</option><option>Remodeling</option><option>Cleaning</option><option>Home valuation</option><option>Something else</option><option>I just have a question</option></select></fieldset><fieldset><legend>How soon do you need it?</legend><label class="opt"><input type="radio" name="timing" value="As soon as possible" required> As soon as possible</label><label class="opt"><input type="radio" name="timing" value="This week" required> This week</label><label class="opt"><input type="radio" name="timing" value="This month" required> This month</label><label class="opt"><input type="radio" name="timing" value="Just planning ahead" required> Just planning ahead</label></fieldset><fieldset><legend>Tell us a little about it, or type your question.</legend><textarea name="details" rows="5" required></textarea></fieldset><fieldset><legend>Your name</legend><input type="text" name="name" required></fieldset><fieldset><legend>Where is the home? Street and city.</legend><input type="text" name="address" required></fieldset><input type="hidden" name="vendor">
-<div class="nav-row"><button type="button" class="back" id="request-back">&larr; Back</button><button class="btn btn-primary" type="submit" id="request-next">Start &rarr;</button></div></form>
-<div class="after" id="request-after"><legend>Now press send in your email app.</legend><p>Send it from the email you joined with. To add photos, attach them first.</p>
-<p>Nothing opened? Email <b>leo@leochenre.com</b> with the subject <b>HCP Request</b> and paste this:</p><div class="copy" id="request-copy"></div></div></div></main>
-<script>
-(function(){var f=document.getElementById('request-f'),steps=[].slice.call(f.querySelectorAll('fieldset')),i=0,$=function(x){return document.getElementById('request-'+x)};
+.fcard .send{margin-top:26px;border:0;cursor:pointer;font:inherit;font-weight:700}.fcard .send[disabled]{opacity:.6;cursor:default}
+.hp{position:absolute;left:-9999px}.err{display:none;color:var(--crimson);font-weight:600;margin-top:14px}.after{display:none}.about{margin:0 0 18px}.about[hidden]{display:none}.about button{border:0;background:none;padding:0;font:inherit;color:var(--teal);text-decoration:underline;cursor:pointer}</style>
+<main class="fwrap"><div class="fcard"><form id="request-f"><h2>Tell us what you need</h2><p>We read every request ourselves.</p><p class="about" hidden>Asking about <b></b>. <button type="button">Ask about something else</button></p><label class="q"><span>What do you need help with?</span><select name="category" required><option value="">Pick one</option><option>Handyman and repairs</option><option>Plumbing and water</option><option>Roof and outside</option><option>Heating and cooling</option><option>Electrical and lighting</option><option>Appliances</option><option>Pests and termites</option><option>Floors and painting</option><option>Yard and garden</option><option>Remodeling</option><option>Cleaning</option><option>Home valuation</option><option>Something else</option><option>I just have a question</option></select></label><fieldset class="q"><legend>How soon do you need it?</legend><div class="opts"><label class="opt"><input type="radio" name="timing" value="As soon as possible" required> As soon as possible</label><label class="opt"><input type="radio" name="timing" value="This week" required> This week</label><label class="opt"><input type="radio" name="timing" value="This month" required> This month</label><label class="opt"><input type="radio" name="timing" value="Just planning ahead" required> Just planning ahead</label></div></fieldset><label class="q"><span>Tell us a little about it, or type your question.</span><textarea name="details" rows="5" required></textarea></label><label class="q"><span>Vendor you are asking about (optional)</span><input type="text" name="vendor"></label><label class="q"><span>Your name</span><input type="text" name="name" required autocomplete="name"></label><label class="q"><span>Where is the home? Street and city.</span><input type="text" name="address" required autocomplete="street-address"></label><label class="q who"><span>Email you joined with</span><input type="email" name="email" required autocomplete="email"></label>
+<input type="text" name="site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn btn-primary send" type="submit">Send</button>
+<p class="err" role="alert">That did not send. Check your connection and press Send again, or email leo@leochenre.com.</p></form>
+<div class="after" id="request-after" role="status"><h2>We got your request.</h2><p>We read every one ourselves and reply by email.</p><p>Have photos? Reply to the email we send you and attach them.</p></div></div></main>
+<script>(function(){var f=document.getElementById('request-f'),btn=f.querySelector('.send'),err=f.querySelector('.err'),sent=false;
 var v=location.hash.match(/vendor=([^&]*)/);if(v&&f.elements.vendor)f.elements.vendor.value=decodeURIComponent(v[1]);
-steps.forEach(function(s){s.classList.add('step')});
-function show(n){i=n;steps.forEach(function(s,k){s.classList.toggle('on',k===n)});
-$('fill').style.width=(n/(steps.length-1)*100)+'%';$('count').textContent=n?'Step '+n+' of '+(steps.length-1):'';
-$('back').style.visibility=n?'visible':'hidden';$('next').innerHTML=n===0?'Start &rarr;':n===steps.length-1?'Send':'Next &rarr;';}
-function ok(){return [].every.call(steps[i].querySelectorAll('input,select,textarea'),function(e){if(e.type==='text'||e.tagName==='TEXTAREA')e.value=e.value.trim();return e.reportValidity()})}
-$('back').addEventListener('click',function(){show(i-1)});
-f.addEventListener('change',function(e){if(e.target.type==='radio'&&i<steps.length-1){var at=i;setTimeout(function(){if(i===at)show(at+1)},200)}});
-f.addEventListener('submit',function(e){e.preventDefault();if(!ok())return;if(i<steps.length-1)return show(i+1);
-var d=new FormData(f);
-var t=[["category","Need help with"],["timing","How soon"],["vendor","Vendor"],["name","Name"],["address","Home address"],["details","Details"]].filter(function(k){return d.get(k[0])}).map(function(k){return k[1]+': '+d.get(k[0])}).join('\n');
-$('copy').textContent=t;f.style.display='none';$('after').style.display='block';$('count').textContent='Last step';
-location.href='mailto:leo@leochenre.com?subject='+encodeURIComponent('HCP Request')+'&body='+encodeURIComponent(t);});show(0);})();
-</script><footer class="site-ft">
+async function who(){try{var k=localStorage.getItem('hcm');if(!k)return '';var b=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('id:'+k)));
+return [].map.call(b,function(x){return('0'+x.toString(16)).slice(-2)}).join('').slice(0,16)}catch(x){return ''}}
+var member=who();member.then(function(id){if(id){var w=f.querySelector('.who');w.hidden=true;w.querySelector('input').required=false}});
+function done(){sent=true;btn.disabled=false;btn.textContent='Send';f.style.display='none';var a=document.getElementById('request-after');a.style.display='block';a.scrollIntoView({block:'center'})}
+f.addEventListener('submit',async function(e){e.preventDefault();
+[].forEach.call(f.querySelectorAll('input[type=text],textarea'),function(x){x.value=x.value.trim()});
+if(!f.reportValidity())return;if(f.elements.site.value)return done();
+var d=new FormData(f),a={};["category", "timing", "vendor", "name", "address", "email", "details", "h01", "h02", "h03", "h04", "h05", "h06", "h07", "h08", "h09", "h10", "h11", "h12", "h13", "h14"].forEach(function(k){var x=d.get(k);if(x)a[k]=x});
+var body=new URLSearchParams();body.set('entry.886837008',JSON.stringify({kind:'request',member:await member,answers:a}));
+btn.disabled=true;btn.textContent='Sending...';err.style.display='none';
+try{await fetch('https://docs.google.com/forms/d/e/1FAIpQLSc9UZ6q3X3Im3qHHFybDSl3ujBg8z96GpPpMXuELu7-P0e1TA/formResponse',{method:'POST',mode:'no-cors',body:body});done()}
+catch(x){btn.disabled=false;btn.textContent='Send';err.style.display='block'}});
+f.fill=function(vendor,trade){var c=f.elements.category,a=f.querySelector('.about'),was=f.elements.vendor.value;
+if(sent||(was&&was!==vendor)){f.elements.details.value='';[].forEach.call(f.elements.timing,function(r){r.checked=false})}
+if(sent){sent=false;f.style.display='';document.getElementById('request-after').style.display='none'}
+if(trade&&![].some.call(c.options,function(o){return o.value===trade}))c.add(new Option(trade,trade));
+c.value=trade;f.elements.vendor.value=vendor;a.hidden=!vendor;a.querySelector('b').textContent=vendor;filled(!!vendor)};
+f.querySelector('.about button').addEventListener('click',function(){f.fill('','')});
+function filled(on){['category','vendor'].forEach(function(k){f.elements[k].closest('.q').hidden=on})}})();</script><footer class="site-ft">
   <div class="wrap">
     <div class="ft-logos">
       <a href="https://leochenre.com/" target="_blank" rel="noopener noreferrer"><img class="lc" src="/assets/lcre-logo-white.png" alt="Leo Chen Real Estate Group" width="532" height="150" loading="lazy"></a>
