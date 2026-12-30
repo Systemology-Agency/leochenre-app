@@ -124,6 +124,16 @@ h1 .h1b{display:block;font-size:var(--t-l);line-height:1.28;font-weight:700;colo
 
 /* proof strip under the hero */
 .strip{padding:44px 0;text-align:center}
+.film{max-width:920px;margin:0 auto 56px}
+.screen{position:relative;border-radius:var(--radius);overflow:hidden;background:#000;box-shadow:var(--lift)}
+.screen video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.play{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border:0;border-radius:50%;background:#fff;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .2s ease}
+.play:hover{transform:scale(1.06)}
+.play:focus-visible{outline:4px solid var(--blue-mid);outline-offset:4px}
+.play svg{width:46px;height:46px;fill:var(--ink)}
+.film .cta{margin-top:30px}
+.film .btn{font-size:1.15rem;padding:18px 40px}
 .strip blockquote{font-size:var(--t-m);line-height:1.5;font-weight:600;color:var(--ink);max-width:36em;margin:10px auto 6px;text-wrap:balance}
 .strip cite{font-style:normal;font-size:var(--t-s);color:var(--muted)}
 .area{font-size:var(--t-s);color:var(--muted);margin:18px auto 0;max-width:52em;text-wrap:balance}
@@ -328,6 +338,10 @@ details p{margin:10px 0 0;max-width:40em}
   .facts li:nth-child(2)::after{background:linear-gradient(180deg,var(--blue-mid),var(--crimson-hi))}
   .js .facts:not(.go) li::after{transform:scaleY(0)}
   .strip{padding:36px 0}
+  .film{margin-bottom:40px}
+  .play{width:68px;height:68px;margin:-34px 0 0 -34px}
+  .play svg{width:34px;height:34px}
+  .film .btn{font-size:1.05rem;padding:16px 12px}
   .pain .ask{font-size:1.3rem}
   .tile{padding:0}
   .cmp{margin-top:44px;border-radius:0;box-shadow:none;overflow:visible}
@@ -426,6 +440,16 @@ details p{margin:10px 0 0;max-width:40em}
 
 <section class="strip soft">
   <div class="wrap">
+    <div class="film" id="video">
+      <div class="screen">
+        <video id="film" controls playsinline preload="none" poster="/assets/video/oc-home-club-poster.jpg" width="1280" height="720" aria-label="What OC Home Club is and how it saves you time and money">
+          <source src="/assets/video/oc-home-club.mp4" type="video/mp4">
+          <track kind="captions" src="/assets/video/oc-home-club.vtt" srclang="en" label="English">
+        </video>
+        <button class="play" id="filmplay" type="button" aria-label="Play the video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z"/></svg></button>
+      </div>
+      <p class="cta"><a class="btn" id="filmbtn" href="https://buy.stripe.com/14AbJ04L74zJ6U92C7d7q0Z" target="_blank" rel="noopener noreferrer">Sign up now for $97 a year</a></p>
+    </div>
     <figure class="q">
       <span class="stars" aria-hidden="true"></span>
       <blockquote>"He had handyman and general contractor resources that were reliable, did good work and much appreciated."</blockquote>
@@ -765,6 +789,13 @@ details p{margin:10px 0 0;max-width:40em}
     if(!imgs[n].complete||!imgs[n].naturalWidth)return;
     imgs[n].classList.add("on");imgs[i].classList.remove("on");i=n;load((i+1)%imgs.length);
   },4200);
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById("film"),b=document.getElementById("filmplay");if(!v||!b)return;
+  b.addEventListener("click",function(){v.play();v.focus();});
+  v.addEventListener("play",function(){b.hidden=true;b.style.display="none";});
 })();
 </script>
 <script>
